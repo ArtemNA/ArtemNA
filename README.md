@@ -30,6 +30,14 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <h4>🎮 <a href="https://github.com/ArtemNA/backseat">Backseat</a></h4>
+      Stream your game to friends straight from your PC to theirs, with voice chat in rooms. Feels like a small Discord server: rooms by invite, anyone can go live, several streams at once. Video goes peer-to-peer with no media server in between, encoded on the GPU (AV1 / H.265 / H.264, up to 1440p60), and each viewer picks their own quality. Native GPU-drawn window, no browser engine inside, auto-updates.<br>
+      Download: <a href="https://github.com/ArtemNA/backseat/releases/latest">Windows</a><br><br>
+      <code>Rust</code> <code>GPUI</code> <code>WebRTC</code> <code>GStreamer</code> <code>P2P</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4>💰 Price of Exile — <a href="https://github.com/ArtemNA/price-of-exile">PoE 1</a> · <a href="https://github.com/ArtemNA/price-of-exile-2">PoE 2</a></h4>
       Fast price check overlay for Path of Exile 1 and 2, one app for both games: trade listings and bulk exchange, poe.ninja prices with trends and related items, item and map check, stash search presets, chat commands. Two themes (its own and Awakened PoE Trade's look), English / Ukrainian / Russian interface, auto-updates.<br>
       Download: <a href="https://github.com/ArtemNA/price-of-exile/releases/latest">PoE 1</a> · <a href="https://github.com/ArtemNA/price-of-exile-2/releases/latest">PoE 2</a><br><br>
