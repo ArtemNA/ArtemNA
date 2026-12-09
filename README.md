@@ -57,27 +57,10 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🎬 <a href="https://github.com/ArtemNA/watch-list">watch-list</a> · <a href="https://watch-list-web.vercel.app">live</a></h4>
-      Local-first movie &amp; TV list (PWA) with optional cloud sync, custom lists and sharing.<br><br>
-      <code>Angular</code> <code>Vercel</code> <code>MongoDB</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🗺️ <a href="https://github.com/ArtemNA/poe-utils-ng">poe-utils-ng</a> · <a href="https://poe-utils-ng.vercel.app">live</a></h4>
-      Path of Exile toolset, including an atlas tree selector built on a Steiner-tree solver.<br><br>
-      <code>Angular 20</code> <code>Signals</code> <code>Vercel</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4>📤 <a href="https://github.com/ArtemNA/local-drop">local-drop</a> · <a href="https://local-drop.onrender.com">live</a></h4>
       Peer-to-peer file &amp; text sharing between devices over WebRTC, with a 6-digit MITM check.<br><br>
       <code>Node.js</code> <code>WebRTC</code> <code>WebSocket</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧭 <a href="https://github.com/ArtemNA/poe2-location-tracker">poe2-location-tracker</a></h4>
-      Desktop companion for the Path of Exile 2 campaign: zone guide plus a live current-zone tracker.<br><br>
-      <code>Tauri</code> <code>JavaScript</code>
     </td>
   </tr>
 </table>
