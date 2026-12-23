@@ -38,9 +38,9 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>💰 Price of Exile — <a href="https://github.com/ArtemNA/price-of-exile">PoE 1</a> · <a href="https://github.com/ArtemNA/price-of-exile-2">PoE 2</a></h4>
-      Fast price check overlay for Path of Exile 1 and 2, one app for both games: trade listings and bulk exchange, poe.ninja prices with trends and related items, item and map check, stash search presets, chat commands. Two themes (its own and Awakened PoE Trade's look), English / Ukrainian / Russian interface, auto-updates.<br>
-      Download: <a href="https://github.com/ArtemNA/price-of-exile/releases/latest">PoE 1</a> · <a href="https://github.com/ArtemNA/price-of-exile-2/releases/latest">PoE 2</a><br><br>
+      <h4>💰 <a href="https://github.com/ArtemNA/price-of-exile">Price of Exile</a></h4>
+      Fast price check overlay for Path of Exile 1 and 2. One app for both games: it sees which one is in front and works with that. Trade listings and bulk exchange, in-game Currency Exchange rates, poe.ninja prices with trends and related items, item and map check, stash search presets, chat commands. Two themes, English / Ukrainian / Russian interface, auto-updates.<br>
+      Download: <a href="https://github.com/ArtemNA/price-of-exile/releases/latest">Windows</a><br><br>
       <code>Tauri</code> <code>Rust</code> <code>Angular</code> <code>Signals</code>
     </td>
   </tr>
